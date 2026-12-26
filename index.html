@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home — Smart Classrooms & Commercial Displays | Jayash Digital World (JDW)</title>
+  <meta name="description" content="Jayash Digital World (JDW) Patna — Authorized partner for Cybernetyx, LG, and MAXHUB interactive flat panels, digital signage, and video conferencing." />
+  <link rel="icon" type="image/png" href="assets/logos/jdw-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Botanical-Green Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Jayash Digital World Home">
+        <img src="assets/logos/jdw-mark.png" alt="JDW Logo" class="brand-logo-img" />
+        <span class="brand-name-full">Jayash Digital World</span>
+        <span class="brand-name-short">JDW</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="cybernetyx.html">Cybernetyx</a></li>
+          <li><a href="lg.html">LG</a></li>
+          <li><a href="maxhub.html">MAXHUB</a></li>
+          <li><a href="products.html">All Catalog</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="open-search-btn" class="icon-btn" aria-label="Search Products">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Contact Us</a>
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="Open Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" role="navigation" aria-label="Mobile Navigation">
+    <a href="index.html" class="active">Home</a>
+    <a href="cybernetyx.html">Cybernetyx</a>
+    <a href="lg.html">LG</a>
+    <a href="maxhub.html">MAXHUB</a>
+    <a href="products.html">All Catalog</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <!-- Global Live Search Overlay -->
+  <div id="search-overlay" class="search-overlay" role="dialog" aria-modal="true" aria-label="Search JDW Catalog">
+    <div class="search-box-panel">
+      <div class="search-input-row">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#187A62" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="global-search-input" placeholder="Search Cybernetyx, LG, MAXHUB, Interactive Flat Panels, Signage..." autocomplete="off" />
+        <button type="button" id="close-search-btn" class="btn btn-outline-dark btn-sm">Esc</button>
+      </div>
+      <div id="global-search-results" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 5-Second Smooth Auto-Sliding Hero Section -->
+    <section id="hero-slider" class="hero-slider" aria-label="Featured Display Solutions">
+      <div class="slides-wrapper">
+        <!-- Slide 1: Cybernetyx -->
+        <div class="hero-slide active">
+          <div class="container hero-grid">
+            <div>
+              <span class="hero-eyebrow">Cybernetyx · AI Smart Classrooms</span>
+              <h1 class="hero-title">Welcome to the Era of Interactive Intelligence</h1>
+              <p class="hero-desc">Transform schools, coaching institutes, and universities with Cybernetyx EyeRIS 4K Interactive Flat Panels and the BrightClass AI teaching ecosystem.</p>
+              <div class="hero-cta-group">
+                <a href="cybernetyx.html" class="btn btn-primary">Explore Cybernetyx →</a>
+                <a href="contact.html" class="btn btn-outline-light">Book Live Demo</a>
+              </div>
+            </div>
+            <div class="hero-visual-stage">
+              <div class="hero-device-frame">
+                <img src="assets/images/slide-eyeris.webp" alt="Cybernetyx EyeRIS Interactive Flat Panel" />
+                <div class="hero-floating-badge">✦ 4K PixelTouch · BrightClass AI Suite</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2: LG Business Solutions -->
+        <div class="hero-slide">
+          <div class="container hero-grid">
+            <div>
+              <span class="hero-eyebrow">LG Commercial Display · 24/7 Signage</span>
+              <h1 class="hero-title">Commercial Clarity Built for Every Space</h1>
+              <p class="hero-desc">Deploy LG UH5N-E 500-nit UHD Digital Signage, Google EDLA CreateBoards, and ultra-narrow video walls engineered for non-stop enterprise reliability.</p>
+              <div class="hero-cta-group">
+                <a href="lg.html" class="btn btn-primary">Explore LG Displays →</a>
+                <a href="products.html" class="btn btn-outline-light">View Full Catalog</a>
+              </div>
+            </div>
+            <div class="hero-visual-stage">
+              <div class="hero-device-frame">
+                <img src="assets/images/slide-spaces.webp" alt="LG Commercial Digital Signage & CreateBoard" />
+                <div class="hero-floating-badge">✦ 500 Nits IPS · webOS 6.0 · IP5X</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: MAXHUB UC & Collaboration -->
+        <div class="hero-slide">
+          <div class="container hero-grid">
+            <div>
+              <span class="hero-eyebrow">MAXHUB · Integrated Display & UC</span>
+              <h1 class="hero-title">Trusted Solutions for Executive Boardrooms</h1>
+              <p class="hero-desc">Combine MAXHUB V6 Interactive Panels, 48MP AI video conferencing bars, and seamless Raptor All-in-One LED walls for effortless hybrid meetings.</p>
+              <div class="hero-cta-group">
+                <a href="maxhub.html" class="btn btn-primary">Explore MAXHUB →</a>
+                <a href="contact.html" class="btn btn-outline-light">Request Quote</a>
+              </div>
+            </div>
+            <div class="hero-visual-stage">
+              <div class="hero-device-frame">
+                <img src="assets/images/jdw-banner.webp" alt="Jayash Digital World MAXHUB & Smart Board Solutions" />
+                <div class="hero-floating-badge">✦ 48MP AI Framing · USB-C 65W BYOM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="slider-arrow prev" aria-label="Previous slide">‹</button>
+      <button type="button" class="slider-arrow next" aria-label="Next slide">›</button>
+
+      <div class="slider-dots" role="tablist" aria-label="Slide navigation">
+        <button type="button" class="slider-dot active" aria-label="Slide 1"></button>
+        <button type="button" class="slider-dot" aria-label="Slide 2"></button>
+        <button type="button" class="slider-dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- Trusted By Organisations Infinite Motion Marquee -->
+    <section class="trusted-section" aria-label="Trusted by organisations worldwide">
+      <div class="container">
+        <p class="trusted-label">Trusted by leading organisations &amp; global enterprises</p>
+      </div>
+      <div class="marquee-viewport">
+        <div class="marquee-track">
+          <span class="org-pill">TATA MOTORS</span>
+          <span class="org-pill">IBM</span>
+          <span class="org-pill">Deloitte.</span>
+          <span class="org-pill">Infosys</span>
+          <span class="org-pill">SAMSUNG</span>
+          <span class="org-pill">Jio</span>
+          <span class="org-pill">Godrej</span>
+          <span class="org-pill">Coca-Cola</span>
+          <span class="org-pill">OLA</span>
+          <span class="org-pill">lenskart</span>
+          <span class="org-pill">Domino's</span>
+          <span class="org-pill">SimilarWeb</span>
+          <span class="org-pill">gupshup</span>
+          <!-- Duplicate track for seamless infinite loop -->
+          <span class="org-pill">TATA MOTORS</span>
+          <span class="org-pill">IBM</span>
+          <span class="org-pill">Deloitte.</span>
+          <span class="org-pill">Infosys</span>
+          <span class="org-pill">SAMSUNG</span>
+          <span class="org-pill">Jio</span>
+          <span class="org-pill">Godrej</span>
+          <span class="org-pill">Coca-Cola</span>
+          <span class="org-pill">OLA</span>
+          <span class="org-pill">lenskart</span>
+          <span class="org-pill">Domino's</span>
+          <span class="org-pill">SimilarWeb</span>
+          <span class="org-pill">gupshup</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Portals (Clean Gateway to Multi-Page Catalog) -->
+    <section class="section section-sage">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">Authorized Technology Partners</span>
+            <h2 class="section-title">Explore Solutions Brand by Brand</h2>
+            <p class="section-subtitle">Select a brand to explore dedicated product specifications, classroom bundles, and commercial display lineups.</p>
+          </div>
+          <a href="products.html" class="btn btn-outline-dark">View All 12 Products →</a>
+        </div>
+
+        <div class="brand-portals-grid">
+          <a href="cybernetyx.html" class="brand-portal-card reveal">
+            <span class="brand-badge">4 Products · Education &amp; AI</span>
+            <h3>Cybernetyx</h3>
+            <p>AI-enabled EyeRIS 4K Interactive Flat Panels, BrightClass teaching apps, Galileo UC bars, and optical touch sensors.</p>
+            <span class="portal-link-text">Open Cybernetyx Page <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="lg.html" class="brand-portal-card reveal">
+            <span class="brand-badge">4 Products · 24/7 Commercial</span>
+            <h3>LG Business</h3>
+            <p>500-nit UHD Digital Signage, Google EDLA CreateBoard interactive displays, ultra-narrow video walls, and 136" All-in-One LED.</p>
+            <span class="portal-link-text">Open LG Page <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="maxhub.html" class="brand-portal-card reveal">
+            <span class="brand-badge">4 Products · Enterprise UC</span>
+            <h3>MAXHUB</h3>
+            <p>V6 Classic Interactive Panels with 48MP AI cameras, Raptor integrated LED walls, UC S15 video bars, and CMD signage.</p>
+            <span class="portal-link-text">Open MAXHUB Page <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Flagship Products -->
+    <section class="section section-eucalyptus">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">Flagship Hardware</span>
+            <h2 class="section-title">Featured Interactive &amp; Commercial Displays</h2>
+            <p class="section-subtitle">Click <strong>View Specs</strong> on any product for full technical details and instant spec-sheet download.</p>
+          </div>
+          <a href="products.html" class="btn btn-primary">Browse Complete Catalog</a>
+        </div>
+
+        <div id="featured-products-grid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Smart Space Configurator -->
+    <section class="section section-sage">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">Interactive Room Blueprint</span>
+            <h2 class="section-title">Explore a Smart Classroom &amp; Boardroom Setup</h2>
+            <p class="section-subtitle">Click any numbered hotspot on the room blueprint to inspect the recommended JDW hardware integration.</p>
+          </div>
+        </div>
+
+        <div class="space-configurator reveal">
+          <div class="space-canvas">
+            <svg viewBox="0 0 560 300" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Architectural Room Grid -->
+              <rect x="20" y="20" width="520" height="260" rx="14" fill="#0B241E" stroke="#5EEAD4" stroke-opacity="0.22" stroke-width="1.5"/>
+              <line x1="20" y1="220" x2="540" y2="220" stroke="#5EEAD4" stroke-opacity="0.2"/>
+              <!-- Main Interactive Flat Panel -->
+              <rect x="130" y="54" width="240" height="132" rx="8" fill="#133D33" stroke="#5EEAD4" stroke-width="2"/>
+              <rect x="144" y="68" width="130" height="72" rx="4" fill="#1C5749"/>
+              <rect x="284" y="68" width="72" height="72" rx="4" fill="#184C40"/>
+              <!-- Video Conferencing Bar -->
+              <rect x="205" y="192" width="90" height="14" rx="7" fill="#22A384"/>
+              <!-- Side Digital Signage -->
+              <rect x="425" y="68" width="76" height="114" rx="6" fill="#133D33" stroke="#2DD4BF" stroke-width="1.8"/>
+              <rect x="435" y="80" width="56" height="52" rx="3" fill="#1C5749"/>
+              <!-- Conference Table -->
+              <path d="M165 256 L205 224 L355 224 L395 256 Z" fill="#17453A" stroke="#5EEAD4" stroke-opacity="0.35"/>
+            </svg>
+
+            <button type="button" class="hotspot-btn active" data-spot="panel" style="top:38%;left:44%;" aria-label="Interactive Flat Panel">1</button>
+            <button type="button" class="hotspot-btn" data-spot="camera" style="top:64%;left:44%;" aria-label="4K AI Video Bar">2</button>
+            <button type="button" class="hotspot-btn" data-spot="signage" style="top:42%;left:82%;" aria-label="Commercial Digital Signage">3</button>
+          </div>
+
+          <div class="space-info-panel">
+            <div>
+              <span id="space-spot-badge" class="brand-badge">Cybernetyx / MAXHUB</span>
+              <h3 id="space-spot-title" style="margin:14px 0 10px;font-size:1.38rem;color:var(--ink-primary);">4K Interactive Flat Panel (65" / 75" / 86")</h3>
+              <p id="space-spot-desc" style="margin:0;color:var(--ink-secondary);font-size:0.96rem;">
+                Zero-lag optical/infrared touch display with built-in AI teaching tools, 4-way wireless casting, and dual Android + OPS Windows capability.
+              </p>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a id="space-spot-link" href="cybernetyx.html" class="btn btn-primary btn-sm">Explore Hardware →</a>
+              <a href="contact.html" class="btn btn-outline-dark btn-sm">Plan Your Room</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compact Partner CTA Banner -->
+    <section class="section section-eucalyptus" style="padding-top:42px;padding-bottom:78px;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="section-kicker" style="color:var(--mint-glow);">Patna Showroom &amp; Pan-Bihar Installation</span>
+            <h2 style="margin:0 0 8px;font-size:1.85rem;">Ready to Upgrade Your Classroom or Boardroom?</h2>
+            <p style="margin:0;color:var(--ink-on-dark-muted);max-width:580px;">Get transparent institutional pricing, live on-site demonstrations, and end-to-end installation from Jayash Digital World.</p>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary">Request Official Quote</a>
+            <a href="tel:+916299540144" class="btn btn-outline-light">Call +91 6299540144</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Product Specification Modal -->
+  <div id="product-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="product-modal-title" style="margin:0;font-size:1.22rem;color:var(--ink-primary);">Product Specifications</h3>
+        <button type="button" id="close-product-modal" class="btn btn-outline-dark btn-sm">Close ✕</button>
+      </div>
+      <div id="product-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Enterprise Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link" style="margin-bottom:14px;">
+            <img src="assets/logos/jdw-mark.png" alt="JDW Logo" class="brand-logo-img" />
+            <span class="brand-name-full" style="display:inline;">Jayash Digital World</span>
+          </a>
+          <p style="margin:10px 0 14px;font-size:0.9rem;max-width:340px;">
+            Your complete digital teaching board, interactive flat panel, commercial signage, and video conferencing partner in Bihar and across India.
+          </p>
+          <div style="font-size:0.84rem;color:var(--mint-glow);font-weight:600;">GSTIN: 10HVMPK1683M1Z6 · State: 10-Bihar</div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Brands</h4>
+          <ul class="footer-links">
+            <li><a href="cybernetyx.html">Cybernetyx Solutions</a></li>
+            <li><a href="lg.html">LG Commercial Displays</a></li>
+            <li><a href="maxhub.html">MAXHUB Collaboration</a></li>
+            <li><a href="products.html">All Products Catalog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Jayash Digital World</a></li>
+            <li><a href="contact.html">Contact & Quote Request</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Patna Showroom</h4>
+          <ul class="footer-links">
+            <li>Ashiyana Digha Path, Ramnagri More, Near Sharon's Public School, Patna, Bihar</li>
+            <li><a href="tel:+916299540144">Phone: +91 6299540144</a></li>
+            <li><a href="mailto:jayashdigitalworld@gmail.com">jayashdigitalworld@gmail.com</a></li>
+            <li style="display:flex;gap:14px;margin-top:6px;">
+              <a data-social="instagram" href="https://www.instagram.com/jayashdigitalworld/" target="_blank" rel="noopener">Instagram</a>
+              <a data-social="facebook" href="https://www.facebook.com/people/Jayash-Digital-World/61575748144626/" target="_blank" rel="noopener">Facebook</a>
+              <a data-social="youtube" href="https://www.youtube.com/@JAYASHDIGITALWORLD" target="_blank" rel="noopener">YouTube</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Jayash Digital World (JDW). All rights reserved.</div>
+        <div>Authorized Smart Classroom & Enterprise AV Integrator</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/social-links.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/slider.js"></script>
+</body>
+</html>
